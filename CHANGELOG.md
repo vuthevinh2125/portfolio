@@ -2,6 +2,12 @@
 
 A log of each round of changes to this portfolio, newest first. Each entry says what changed, why, and how it was checked.
 
+## 2026-11-22 · VietUrban: five languages and the latest repository state
+
+- VietUrban card: 436 commits; "Story opening, five languages" (runtime localisation into English, Vietnamese, Chinese, Japanese and Korean, subtitles included, UI fits each language); "Two game modes" notes that Nam's mode adds accounts and cloud saves on Firebase; stack adds localisation.
+- Skills: runtime localisation (5 languages, CJK fonts).
+- The game's own README on GitHub was brought up to date the same day.
+
 ## 2026-11-18 · VietUrban card brought up to date
 
 Checked against the repository (400 commits, 340 by Vinh; README; code under Assets/Project):

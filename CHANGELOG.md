@@ -2,10 +2,16 @@
 
 A log of each round of changes to this portfolio, newest first. Each entry says what changed, why, and how it was checked.
 
+## 2026-12-12 · labelqc project card with real results
+
+- New project card **labelqc** after NetSentinel. Numbers come from the COCO128 experiment in the labelqc repo (`experiments/results/`): 929 human labels checked (4 boxes under 4 px, 2 unlabeled images, 9 of 80 classes empty); YOLO11n pre-labels vs human labels peak at F1 0.61 (conf 0.25); at conf 0.5, precision 0.93 and recall 0.38; recall 20% on small vs 81% on large objects; 18 matched boxes with the wrong class. The card states that YOLO11n was trained on these images, so the numbers are optimistic.
+- Skills: Machine learning & evaluation adds evaluating model pre-labels against human labels.
+- Inter-annotator agreement between two people has not been measured yet, so the card does not claim it.
+
 ## 2026-12-12 · Skills from labelqc
 
 - Skills: Machine learning & evaluation adds inter-annotator and gold-set agreement for labels (IoU box matching, F1); Data & cloud adds the COCO annotation format and automated label quality checks.
-- Source: [labelqc](https://github.com/vuthevinh2125/labelqc), a Python tool for COCO bounding-box label QC. So far it has only been run on synthetic demo data, so no project card or results are on the page yet.
+- Source: [labelqc](https://github.com/vuthevinh2125/labelqc), a Python tool for COCO bounding-box label QC. At that point it had only been run on synthetic demo data.
 
 ## 2026-11-22 · VietUrban: five languages and the latest repository state
 

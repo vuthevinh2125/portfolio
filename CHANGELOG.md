@@ -2,6 +2,11 @@
 
 A log of each round of changes to this portfolio, newest first. Each entry says what changed, why, and how it was checked.
 
+## 2026-12-12 · Skills from labelqc
+
+- Skills: Machine learning & evaluation adds inter-annotator and gold-set agreement for labels (IoU box matching, F1); Data & cloud adds the COCO annotation format and automated label quality checks.
+- Source: [labelqc](https://github.com/vuthevinh2125/labelqc), a Python tool for COCO bounding-box label QC. So far it has only been run on synthetic demo data, so no project card or results are on the page yet.
+
 ## 2026-11-22 · VietUrban: five languages and the latest repository state
 
 - VietUrban card: 436 commits; "Story opening, five languages" (runtime localisation into English, Vietnamese, Chinese, Japanese and Korean, subtitles included, UI fits each language); "Two game modes" notes that Nam's mode adds accounts and cloud saves on Firebase; stack adds localisation.

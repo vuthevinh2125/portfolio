@@ -2,6 +2,12 @@
 
 A log of each round of changes to this portfolio, newest first. Each entry says what changed, why, and how it was checked.
 
+## 2026-12-13 · labelqc: tracking, 3D cuboids, active learning
+
+- labelqc card rewritten around three layers (2D boxes, video tracks, 3D LiDAR cuboids) plus features. All numbers come from the labelqc repo's `experiments/` results: tracking on OpenCV's vtest.avi auto-tracked by YOLO11n + ByteTrack (795 frames, 35 tracks, 44 flags on 22 tracks; two flags checked by eye, both occlusion); KITTI (3 real frames, 6 objects, no flags on human labels, 3/3 injected errors caught); active learning on medical-pills (2 seeds; 48 uncertainty-picked images beat 80 random on mAP50-95 in both: 0.673 vs 0.629, 0.705 vs 0.658); 11 tests on GitHub Actions (Python 3.10, 3.12, 3.13, passing).
+- Limits stated on the card: optimistic pre-label numbers, no ground truth for the video, tiny KITTI sample, two-annotator study not done yet.
+- Skills: ML & evaluation adds active learning and YOLO fine-tuning; Data & cloud adds MOT and KITTI formats and 2D/track/3D label QC.
+
 ## 2026-12-12 · labelqc project card with real results
 
 - New project card **labelqc** after NetSentinel. Numbers come from the COCO128 experiment in the labelqc repo (`experiments/results/`): 929 human labels checked (4 boxes under 4 px, 2 unlabeled images, 9 of 80 classes empty); YOLO11n pre-labels vs human labels peak at F1 0.61 (conf 0.25); at conf 0.5, precision 0.93 and recall 0.38; recall 20% on small vs 81% on large objects; 18 matched boxes with the wrong class. The card states that YOLO11n was trained on these images, so the numbers are optimistic.

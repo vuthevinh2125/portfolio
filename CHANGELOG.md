@@ -2,6 +2,11 @@
 
 A log of each round of changes to this portfolio, newest first. Each entry says what changed, why, and how it was checked.
 
+## 2026-12-13 · labelqc: label noise with known answers
+
+- labelqc card, "Finding label errors with a model": adds the known-answer result (labelqc repo `experiments/results_noise/log.jsonl`): medical-pills labels with 20% of boxes deleted on purpose; 826 missing-label flags, 780 correct (94.4%), 780 of 935 deleted boxes found (83.4%). Shown rounded as 94% and 83%.
+- Dashboard page `labelqc/` rebuilt from the repo's `docs/` with the new section.
+
 ## 2026-12-13 · labelqc: tracking flags vs ground truth
 
 - labelqc card, Layer 2: the video numbers are replaced by a measurement against human ground truth (labelqc repo `experiments/results_tracking_gt/`): TUD-Campus + TUD-Stadtmitte (py-motmetrics sample data), one tracker's output; with the mid-image start/end check, 17 of 23 flags (74%) are within 3 frames of a real error on the same track, and 17 of 35 id switches / hops / breaks are flagged. Limits line updated to match; tests 13 → 15.

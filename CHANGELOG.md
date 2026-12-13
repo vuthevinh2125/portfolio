@@ -2,6 +2,11 @@
 
 A log of each round of changes to this portfolio, newest first. Each entry says what changed, why, and how it was checked.
 
+## 2026-12-13 · labelqc: tracking flags vs ground truth
+
+- labelqc card, Layer 2: the video numbers are replaced by a measurement against human ground truth (labelqc repo `experiments/results_tracking_gt/`): TUD-Campus + TUD-Stadtmitte (py-motmetrics sample data), one tracker's output; with the mid-image start/end check, 17 of 23 flags (74%) are within 3 frames of a real error on the same track, and 17 of 35 id switches / hops / breaks are flagged. Limits line updated to match; tests 13 → 15.
+- Dashboard page `labelqc/` rebuilt from the repo's `docs/`.
+
 ## 2026-12-13 · labelqc: polygons and results dashboard
 
 - New page `labelqc/` (https://vuthevinh2125.github.io/portfolio/labelqc/): the labelqc results dashboard, copied from the labelqc repo's `docs/` (built by `experiments/build_dashboard.py`, every number read from the experiment outputs). The labelqc card links to it with a "Results dashboard" button.

@@ -2,6 +2,13 @@
 
 A log of each round of changes to this portfolio, newest first. Each entry says what changed, why, and how it was checked.
 
+## 2026-12-13 · labelqc: polygons and results dashboard
+
+- New page `labelqc/` (https://vuthevinh2125.github.io/portfolio/labelqc/): the labelqc results dashboard, copied from the labelqc repo's `docs/` (built by `experiments/build_dashboard.py`, every number read from the experiment outputs). The labelqc card links to it with a "Results dashboard" button.
+- labelqc card mentions segmentation polygons; tests 12 → 13. Polygon results (labelqc repo `experiments/results_polygons/`): 929 COCO128-seg polygons, 82 in several pieces; flags 60 → 19 after splitting at bridges; 19 reviewed by eye: 3 real outline errors, 10 real thin parts or tiny objects, 6 unclear.
+- Skills: Data & cloud adds segmentation polygons to label QC.
+- To update the dashboard: rebuild in the labelqc repo, then copy `docs/` here into `labelqc/`.
+
 ## 2026-12-13 · labelqc: finding label errors
 
 - labelqc card: new feature "Finding label errors with a model"; the two-annotator pack moved into "Limits stated" (prepared, not done); tests 11 → 12. Numbers from the labelqc repo (`experiments/results_suspects/`): top 24 flags reviewed by eye per dataset, COCO128 (YOLO11m) 8 label / 4 model / 12 unclear, medical-pills (YOLO11n, 2-fold cross-validation) 1 / 19 / 4. Reviews were done by Claude and are listed per flag in the repo for re-checking.

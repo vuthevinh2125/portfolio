@@ -2,6 +2,11 @@
 
 A log of each round of changes to this portfolio, newest first. Each entry says what changed, why, and how it was checked.
 
+## 2026-12-13 · labelqc: finding label errors
+
+- labelqc card: new feature "Finding label errors with a model"; the two-annotator pack moved into "Limits stated" (prepared, not done); tests 11 → 12. Numbers from the labelqc repo (`experiments/results_suspects/`): top 24 flags reviewed by eye per dataset, COCO128 (YOLO11m) 8 label / 4 model / 12 unclear, medical-pills (YOLO11n, 2-fold cross-validation) 1 / 19 / 4. Reviews were done by Claude and are listed per flag in the repo for re-checking.
+- Skills: ML & evaluation adds finding label errors from cross-validated model predictions.
+
 ## 2026-12-13 · labelqc: tracking, 3D cuboids, active learning
 
 - labelqc card rewritten around three layers (2D boxes, video tracks, 3D LiDAR cuboids) plus features. All numbers come from the labelqc repo's `experiments/` results: tracking on OpenCV's vtest.avi auto-tracked by YOLO11n + ByteTrack (795 frames, 35 tracks, 44 flags on 22 tracks; two flags checked by eye, both occlusion); KITTI (3 real frames, 6 objects, no flags on human labels, 3/3 injected errors caught); active learning on medical-pills (2 seeds; 48 uncertainty-picked images beat 80 random on mAP50-95 in both: 0.673 vs 0.629, 0.705 vs 0.658); 11 tests on GitHub Actions (Python 3.10, 3.12, 3.13, passing).
